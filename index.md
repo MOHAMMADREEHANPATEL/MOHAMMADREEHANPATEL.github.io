@@ -1,15 +1,15 @@
 ---
-title: YOUR NAME
+title: MOHAMMAD REEHAN PATEL
 ---
 
-# Hi, I'm YOUR NAME 👋
+# Hi, I'm MOHAMMAD REEHAN PATEL 👋
 
 Computer Engineering student at **Bahçeşehir University**.
 This page collects the data structures and algorithms I implemented in **C++** in *CMP2003 – Data Structures & Algorithms* (2026–2027).
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/YOUR-USERNAME) · [LinkedIn](https://www.linkedin.com/in/YOUR-LINKEDIN) · your.email@example.com
+📫 [GitHub](https://github.com/YOUR-USERNAME) · [Mohammad Reehan Patel](https://www.linkedin.com/in/YOUR-LINKEDIN) · reehanpatelai@example.com
 
 ---
 
@@ -25,7 +25,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 | 6 | Array-Based Linked List & Recursion | A linked list inside an array; recursive functions | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab06-array-linked-list-recursion) |
 | 7 | Stacks & Queues | Array and linked stacks, circular and linked queues, bracket checker | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab07-stacks-queues) |
 | 8 | Searching & Hashing | Sequential, binary, interpolation search; hash tables | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab08-searching-hashing) |
-| 9 | Sorting | Selection, insertion, merge and quick sort | [view](https://github.com/YOUR-USERNAME/YOUR-USERNAME.github.io/tree/main/labs/lab09-sorting) |
+| 9 | Sorting | Selection, insertion, merge and quick sort | |
 
 > Delete the rows of labs you did not do, and edit "What I built" in your own words.
 
