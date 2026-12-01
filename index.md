@@ -9,7 +9,7 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 **Skills:** C++ · Data Structures · Algorithms · Big-O Analysis · Git & GitHub
 
-📫 [GitHub](https://github.com/MOHAMMADREEHANPATEL) · [Mohammad Reehan Patel](https://www.linkedin.com/in/YOUR-LINKEDIN) · reehanpatelai@example.com
+📫 [GitHub](https://github.com/MOHAMMADREEHANPATEL) · [Mohammad Reehan Patel](https://www.linkedin.com/in/Mohammad Reehan Patel) · reehanpatelai@example.com
 
 ---
 
