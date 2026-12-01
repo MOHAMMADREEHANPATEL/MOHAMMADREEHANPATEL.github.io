@@ -52,4 +52,4 @@ This page collects the data structures and algorithms I implemented in **C++** i
 
 ## 💡 My favorite lab
 
-*LOVED LAB 3*
+*LOVED LAB 5 *
